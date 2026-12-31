@@ -183,8 +183,7 @@ TrackIt/
 
 ```bash
 # 1. Get the code
-# TODO (author): replace <your-repository-url> once the GitHub repository exists
-git clone <your-repository-url> TrackIt
+git clone https://github.com/AquaVenom007/TrackIt.git TrackIt
 cd TrackIt
 
 # 2. Install dependencies (two separate packages)
@@ -451,8 +450,10 @@ The prompts are quoted verbatim in the log; the log also explains where each pie
 | 2 | Validation / error handling | Review frontend validation, Mongoose validation, duplicate detection, HTTP status codes and the Express → React error flow | Review with edge cases (same-day interview-time check, no unique index, date grace); one raised concern (413 handling) appears not to be a problem, but this was read, not run, so it is unconfirmed |
 | 3 | Testing | Review the API and browser test strategy, database isolation and cleanup, gaps and how to reproduce | Review; matches `docs/TESTING.md`; one wrong line reference |
 
-> **TODO (author):** complete the three "Verified personally by the author" rows in `docs/CODE0_USAGE.md` with what
-> you actually checked yourself (or state that you only read the answers).
+> **Personal verification:** the three "Verified personally by the author" rows in `docs/CODE0_USAGE.md` are
+> completed. They record which files and results the author personally inspected (the routes, controller and model
+> files, and the backend and browser test results), kept separate from the source checks Claude Code did on 30 Dec
+> 2026. They do not claim that every Code0 finding or edge case was independently verified.
 
 ---
 
